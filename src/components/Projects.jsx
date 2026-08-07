@@ -4,8 +4,34 @@ import automation from "../assets/projects/automation.png";
 import taskmanager from "../assets/projects/taskmanager.png";
 import loanlens from "../assets/projects/Loanlens.png";
 import NeuroBizAI from "../assets/projects/NeuroBizAI.png";
+import DevProof from "../assets/projects/DevProof.png";
 
 const projects = [
+
+  {
+  title: "NeuroBiz AI",
+  image: NeuroBizAI,
+  description:
+    "AI-powered business intelligence platform for analyzing business data and generating actionable insights.",
+  tech: ["React.js", "Node.js", "Express.js", "MongoDB", "Gemini API"],
+  github: "https://github.com/knitsri/NeuroBiz-AI/tree/main/src",
+  live: "https://neurobiz-ai.onrender.com/owner/dashboard",
+},
+{
+  title: "DevProof",
+  image: DevProof,
+  description:
+    "An AI-powered developer portfolio platform where users can authenticate with GitHub, select their best repositories, and generate a shareable public profile.",
+  tech: [
+    "Next.js",
+    "Prisma",
+    "PostgreSQL",
+    "NextAuth",
+    "Tailwind CSS"
+  ],
+  github: "https://github.com/anjan0546/dev-proof",
+  live: "https://dev-proof-eight.vercel.app/",
+},
   {
     title: "ResumeX",
     image: resumex,
@@ -33,6 +59,7 @@ const projects = [
     github: null,
     live: "https://lnkd.in/gNxYgnRv",
   },
+
   {
     title: "MERN Task Manager",
     image: taskmanager,
@@ -51,15 +78,7 @@ const projects = [
   github: "https://github.com/anjan0546/loanlens-emi-calculator",
   live: "https://soft-tartufo-f8cd9c.netlify.app/",
 },
-{
-  title: "NeuroBiz AI",
-  image: NeuroBizAI,
-  description:
-    "AI-powered business intelligence platform for analyzing business data and generating actionable insights.",
-  tech: ["React.js", "Node.js", "Express.js", "MongoDB", "Gemini API"],
-  github: "https://github.com/knitsri/NeuroBiz-AI/tree/main/src",
-  live: "https://neurobiz-ai.onrender.com/owner/dashboard",
-},
+
 ];
 
 const Projects = () => {
@@ -107,7 +126,7 @@ const Projects = () => {
             />
 
             {/* Featured Badge */}
-            {project.title === "ResumeX" && (
+            {project.title === "NeuroBiz AI" && (
               <span
                 className="
                   bg-blue-600
