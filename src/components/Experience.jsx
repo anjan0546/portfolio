@@ -1,4 +1,4 @@
-import InAmigosLogo from "../assets/inamigos.jpg";
+import InAmigosLogo from "../assets/inAmigos.jpg";
 import { FaBriefcase, FaCalendarAlt } from "react-icons/fa";
 
 const experiences = [
